@@ -3,6 +3,8 @@
  * Plugin Name: Aviso de envío gratis - Personalizado
  * Description: Versión de prácticas con mensajes, estilos y ajustes de umbral personalizables.
  * Version: 1.1.0
+ * License: GPL-2.0-or-later
+ * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  * Requires Plugins: woocommerce
  * Text Domain: aviso-envio-gratis-personalizado
  * Domain Path: /languages
