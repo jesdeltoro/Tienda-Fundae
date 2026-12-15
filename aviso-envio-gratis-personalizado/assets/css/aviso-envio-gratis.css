@@ -1,0 +1,12 @@
+.woocommerce .woocommerce-info.wcae-personalizado,
+.woocommerce-page .woocommerce-info.wcae-personalizado {
+    background-color: #f3edff;
+    border-top: 3px solid #9370db !important;
+    border-left: 4px solid #9370db;
+    color: #241b2f;
+}
+
+.woocommerce .woocommerce-info.wcae-personalizado::before,
+.woocommerce-page .woocommerce-info.wcae-personalizado::before {
+    color: #4cd964;
+}
