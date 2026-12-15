@@ -1,6 +1,6 @@
 # Tienda FUNDAE
 
-Plugin educativo para WordPress y WooCommerce desarrollado durante el curso de FUNDAE.
+Plugin educativo para WordPress y WooCommerce desarrollado como proyecto personal durante el curso de FUNDAE. No es un plugin oficial de FUNDAE ni cuenta con su aval.
 
 ## Aviso de envío gratis personalizado
 
@@ -13,7 +13,7 @@ El plugin muestra un aviso en el carrito clásico que indica cuánto falta para 
 3. Configura el umbral en **Ajustes → Aviso de envío gratis**.
 4. Comprueba el mensaje en la página del carrito clásico de WooCommerce.
 
-Requiere WordPress y WooCommerce. Este proyecto está destinado a un entorno local de pruebas.
+Requiere WordPress y WooCommerce. Este proyecto se ha preparado para aprendizaje y pruebas en un entorno local.
 
 ## Estructura
 
@@ -21,6 +21,10 @@ Requiere WordPress y WooCommerce. Este proyecto está destinado a un entorno loc
 - `aviso-envio-gratis-personalizado/assets/css/aviso-envio-gratis.css`: estilos del aviso.
 - `aviso-envio-gratis-personalizado/uninstall.php`: elimina el ajuste guardado al desinstalar.
 - `docs/pruebas-carrito.md`: registro del reto de verificación del carrito.
+
+## Licencia
+
+El código se distribuye bajo la licencia **GNU GPL versión 2 o, a elección, cualquier versión posterior**. Consulta el archivo `LICENSE`.
 
 ## Estado de verificación
 
